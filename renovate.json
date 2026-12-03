@@ -1,0 +1,17 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "postfix-docker: Dockerfile base image, GitHub Actions, pre-commit hooks, CI tools. Alpine packages (postfix itself) are not pinned: every release and the weekly CI run rebuild the image. PR titles decide the release: build(deps) → patch release (base image of the published image), ci(deps) → none.",
+  "extends": [
+    "github>dreitier/shared-ci-components//renovate/default",
+    "github>dreitier/shared-ci-components//renovate/ci-tooling"
+  ],
+  "packageRules": [
+    {
+      "description": "The base image ends up in the published image → build(deps): patch release",
+      "matchManagers": [
+        "dockerfile"
+      ],
+      "semanticCommitType": "build"
+    }
+  ]
+}
