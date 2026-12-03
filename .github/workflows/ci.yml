@@ -25,7 +25,7 @@ jobs:
         with:
           persist-credentials: false
 
-      # pre-commit version: .github/requirements-ci.txt (Dependabot)
+      # pre-commit version: .github/requirements-ci.txt (Renovate)
       - name: Install pre-commit
         run: pipx install "$(grep -E '^pre-commit==' .github/requirements-ci.txt)"
 
@@ -35,7 +35,7 @@ jobs:
           key: pre-commit-${{ runner.os }}-${{ hashFiles('.pre-commit-config.yaml') }}
 
       # The hooks of .pre-commit-config.yaml (actionlint, shellcheck, file checks), exactly as locally.
-      # Also fails if a hook revision doesn't exist (e.g. a broken Dependabot update). hadolint runs
+      # Also fails if a hook revision doesn't exist (e.g. a broken Renovate update). hadolint runs
       # separately: the hadolint-docker hook uses the untagged image, hadolint-action a pinned version.
       - name: pre-commit
         env:

@@ -84,7 +84,7 @@ gh attestation verify oci://ghcr.io/dreitier/postfix:<tag> --owner dreitier
 - `make build` builds `dreitier/postfix:local`, `make e2e` runs the end-to-end test of the CI against
   [Mailpit](https://mailpit.axllent.org/) (needs Docker and python3).
 - `make hooks` installs the pre-commit hooks (actionlint, hadolint, shellcheck), `make lint` runs them.
-- `make pin-images` pins the base image to its current digest; Dependabot keeps it up to date.
+- `make pin-images` pins the base image to its current digest; Renovate keeps it up to date.
 
 Releases are automated: PRs are squash-merged with a [Conventional Commit](https://www.conventionalcommits.org/)
 title, and every merge to `main` runs [release.yml](.github/workflows/release.yml) — semantic-release derives
