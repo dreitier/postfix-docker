@@ -2,7 +2,7 @@
 
 # Postfix as a pure SMTP relay: accepts mail from the networks in TX_SMTP_RELAY_NETWORKS and forwards
 # everything to TX_SMTP_RELAY_HOST (STARTTLS/TLS + SASL). Configured by entrypoint.sh from the environment.
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source="https://github.com/dreitier/postfix-docker" \
       org.opencontainers.image.description="Postfix SMTP relay that forwards mail to an upstream SMTP server with TLS and SASL authentication" \
