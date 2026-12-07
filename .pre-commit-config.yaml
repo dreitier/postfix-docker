@@ -9,7 +9,7 @@ repos:
       - id: actionlint
 
   - repo: https://github.com/hadolint/hadolint
-    rev: v2.15.1
+    rev: v2.16.1
     hooks:
       # runs hadolint in Docker (latest image); CI uses hadolint-action instead
       - id: hadolint-docker
