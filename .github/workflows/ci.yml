@@ -122,6 +122,6 @@ jobs:
       # CRITICAL/HIGH with a fix, SARIF to the Security tab (category trivy). Reporting only (exit code 0):
       # findings are in Alpine packages and fixed by the next rebuild (the Dockerfile runs apk upgrade)
       - name: Scan image with Trivy
-        uses: dreitier/shared-ci-components/trivy-scan@17ae5f26cae15eb380fc61f7473dbb4d6c47e85a # v1.5.0
+        uses: dreitier/shared-ci-components/trivy-scan@6f67ee127bb4c7bc5bf428b749f38903a9b0f7e5 # v1.5.1
         with:
           image: postfix:ci
